@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#c9142e"><link rel="manifest" href="manifest.webmanifest">
+<title>BÉNIN SOS 360</title><link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header><div class="brand"><span class="brandmark">SOS</span><div><b>BÉNIN SOS 360</b><small>Assistance et orientation</small></div></div><span class="demo">PROTOYPE</span></header>
+<main>
+<section class="hero"><p class="eyebrow">EN CAS D’URGENCE</p><h1>Besoin d’aide ?</h1><p>Appelez les secours sans attendre. L’application peut ensuite préparer le partage de votre position.</p>
+<a class="sos" href="tel:112" aria-label="Appeler le 112">APPELER LES SECOURS <span>112</span></a>
+<p class="note">Le numéro et les services disponibles doivent être confirmés auprès des autorités avant tout lancement public.</p></section>
+<section class="panel"><h2>1. Ma position</h2><p id="gpsStatus">Votre position n’a pas encore été récupérée.</p><button id="locate">Obtenir ma position GPS</button><div id="coords" class="coords" hidden></div><div class="actions"><button id="share" class="secondary" disabled>Partager ma position</button><a id="mapLink" class="button secondary disabled" href="#" target="_blank" rel="noopener">Voir sur la carte</a></div></section>
+<section class="panel"><h2>2. Contacter les services</h2><div class="service"><div><b>SAMU / Urgences</b><small>Numéro à confirmer localement</small></div><a href="tel:112">Appeler</a></div><div class="service"><div><b>Sapeurs-pompiers</b><small>Numéro à confirmer localement</small></div><a href="tel:118">Appeler</a></div><div class="service"><div><b>Police</b><small>Numéro à confirmer localement</small></div><a href="tel:117">Appeler</a></div></section>
+<section class="panel"><h2>3. Prévenir mes contacts</h2><label for="phone">Téléphone d’un contact de confiance</label><input id="phone" type="tel" placeholder="+229 01 XX XX XX XX"><button id="whatsapp" class="secondary">Préparer un message WhatsApp</button><p class="note">Le message est préparé sur votre téléphone. Vous gardez le contrôle avant son envoi.</p></section>
+<section class="panel"><h2>4. Itinéraire et temps estimé</h2><p>Choisissez un établissement ou un point de prise en charge connu pour ouvrir un itinéraire dans votre application de cartes.</p><label for="destination">Destination</label><input id="destination" placeholder="Ex. Centre hospitalier, Cotonou"><button id="route">Calculer / ouvrir l’itinéraire</button><p id="routeNote" class="note">L’estimation affichée par l’application de cartes dépend du trafic et de la destination saisie. Le suivi des véhicules de secours n’est pas encore connecté.</p></section>
+<section class="panel warning"><h2>Suivi des véhicules partenaires</h2><p><b>Mode démonstration — non opérationnel.</b> La carte multi-services (victime + ambulances + pompiers + police) sera activée après accord des services, installation/connexion de leurs GPS et mise en place d’un centre de coordination. Aucun véhicule réel n’est suivi par cette version.</p></section>
+<footer>Prototype de démonstration • Ne remplace pas les services d’urgence officiels.</footer>
+</main><script src="app.js"></script>
+</body></html>

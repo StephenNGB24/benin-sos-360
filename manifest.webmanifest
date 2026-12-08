@@ -1,0 +1,9 @@
+{
+  "name": "BÉNIN SOS 360",
+  "short_name": "BÉNIN SOS",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f5f7",
+  "theme_color": "#c9142e",
+  "icons": []
+}
